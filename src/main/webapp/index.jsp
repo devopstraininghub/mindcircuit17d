@@ -105,7 +105,7 @@ h1 {
 
 <div class="fire"></div>
 
-<h1>MC DEVOPS</h1>
+<h1>WE DEVOPS</h1>
 
 <div class="subtitle">
     AUTOMATE • DEPLOY • INNOVATE
